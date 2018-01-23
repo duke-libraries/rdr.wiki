@@ -1,1 +1,1 @@
-[Customizing Metadata Forms]
+[[Customizing Metadata Forms]]
