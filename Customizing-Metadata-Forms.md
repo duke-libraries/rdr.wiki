@@ -1,7 +1,3 @@
-Metadata form labels
+Metadata form labels - See comments in `config/locales/dataset.en.yml`
 
-    config/locales/dataset.en.yml
-
-Fields, Required fields
-
-    app/forms/hyrax/dataset_form.rb
+Fields, Required fields - See `.terms` and `.required_fields` class methods in `app/forms/hyrax/dataset_form.rb`
